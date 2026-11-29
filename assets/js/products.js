@@ -44,7 +44,7 @@ const STORE_CONFIG = {
 
 // Kategori Pricelist
 const PRICELIST_CATEGORIES = [
-  { id: "all", name: "Semua Kategori", icon: "fa-solid fa-grid-2" },
+  { id: "all", name: "Semua", icon: "fa-solid fa-border-all" },
   { id: "entertainment", name: "Entertainment", icon: "fa-solid fa-film" },
   { id: "music", name: "Music", icon: "fa-solid fa-headphones" },
   { id: "education", name: "Education & AI", icon: "fa-solid fa-brain" },
@@ -60,7 +60,7 @@ const PRICELIST = [
     name: "Netflix",
     category: "entertainment",
     startingPrice: "4k",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_N_logo.svg",
+    logo: "./assets/images/logos/netflix.png",
     notes: [
       "fixing time 0-3 hari",
       "billing indonesia"
@@ -99,7 +99,7 @@ const PRICELIST = [
     name: "WeTV",
     category: "entertainment",
     startingPrice: "2k",
-    logo: "https://img.icons8.com/color/96/wechat.png",
+    logo: "./assets/images/logos/wetv.png",
     notes: [
       "acc seller",
       "login di TV only private"
@@ -122,7 +122,7 @@ const PRICELIST = [
     name: "Vidio Platinum",
     category: "entertainment",
     startingPrice: "4k",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Vidio_logo.svg",
+    logo: "./assets/images/logos/vidio-platinum.png",
     notes: [
       "akun seller"
     ],
@@ -155,7 +155,7 @@ const PRICELIST = [
     name: "Viu",
     category: "entertainment",
     startingPrice: "500p",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Viu_logo.svg",
+    logo: "./assets/images/logos/viu.png",
     notes: [
       "acc seller",
       "durasi harian–6 bulan full garansi",
@@ -189,7 +189,7 @@ const PRICELIST = [
     name: "Disney+ Hotstar",
     category: "entertainment",
     startingPrice: "5k",
-    logo: "https://img.icons8.com/color/96/disney-plus.png",
+    logo: "./assets/images/logos/disney-hotstar.png",
     notes: [
       "private nomor customer",
       "acc seller full garansi"
@@ -211,7 +211,7 @@ const PRICELIST = [
     name: "Youku",
     category: "entertainment",
     startingPrice: "700p",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Youku_logo.svg",
+    logo: "./assets/images/logos/youku.png",
     notes: [
       "akun seller",
       "login google/biasa",
@@ -234,7 +234,7 @@ const PRICELIST = [
     name: "iQIYI",
     category: "entertainment",
     startingPrice: "2,5k",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/d/dd/IQiyi_logo_2022.svg",
+    logo: "./assets/images/logos/iqiyi.png",
     notes: [
       "akun seller",
       "tidak bisa login di tv kecuali priv"
@@ -264,7 +264,7 @@ const PRICELIST = [
     name: "HBO Max",
     category: "entertainment",
     startingPrice: "20k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/hbo-max.png",
+    logo: "./assets/images/logos/hbo-max.png",
     notes: [
       "akun seller"
     ],
@@ -288,7 +288,7 @@ const PRICELIST = [
     name: "Prime Video",
     category: "entertainment",
     startingPrice: "2k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/prime-video.png",
+    logo: "./assets/images/logos/amazon-prime.png",
     notes: [
       "akun seller"
     ],
@@ -309,7 +309,7 @@ const PRICELIST = [
     name: "Melolo",
     category: "entertainment",
     startingPrice: "10k",
-    logo: "https://img.icons8.com/fluency/96/video-playlist.png",
+    logo: "./assets/images/logos/melolo.png",
     notes: [
       "akun seller"
     ],
@@ -324,7 +324,7 @@ const PRICELIST = [
     name: "Bstation",
     category: "entertainment",
     startingPrice: "9k",
-    logo: "https://img.icons8.com/color/96/bilibili.png",
+    logo: "./assets/images/logos/bstation.png",
     notes: [
       "akun seller",
       "tidak bisa login di tv kecuali priv"
@@ -346,7 +346,7 @@ const PRICELIST = [
     name: "Crunchyroll",
     category: "entertainment",
     startingPrice: "9k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/crunchyroll.png",
+    logo: "./assets/images/logos/crunchyroll.png",
     notes: [
       "akun seller",
       "bisa download film",
@@ -367,7 +367,7 @@ const PRICELIST = [
     name: "Loklok",
     category: "entertainment",
     startingPrice: "20k",
-    logo: "https://img.icons8.com/color/96/cinema-.png",
+    logo: "./assets/images/logos/loklok.png",
     notes: [
       "akun seller"
     ],
@@ -388,7 +388,7 @@ const PRICELIST = [
     name: "Catchplay+",
     category: "entertainment",
     startingPrice: "10k",
-    logo: "https://img.icons8.com/color/96/popcorn.png",
+    logo: "./assets/images/logos/catchplay.png",
     notes: [
       "login di web/app",
       "tidak termasuk single rent/buy"
@@ -406,7 +406,7 @@ const PRICELIST = [
     name: "Drakor.id",
     category: "entertainment",
     startingPrice: "7k",
-    logo: "https://img.icons8.com/fluency/96/video-playlist.png",
+    logo: "./assets/images/logos/drakor-id.png",
     notes: [
       "akun seller"
     ],
@@ -424,7 +424,7 @@ const PRICELIST = [
     name: "DramaBoss",
     category: "entertainment",
     startingPrice: "21k",
-    logo: "https://img.icons8.com/color/96/tv-show.png",
+    logo: "./assets/images/logos/dramaboss.png",
     notes: [
       "akun seller"
     ],
@@ -439,7 +439,7 @@ const PRICELIST = [
     name: "DramaBox",
     category: "entertainment",
     startingPrice: "8k",
-    logo: "https://img.icons8.com/fluency/96/video.png",
+    logo: "./assets/images/logos/dramabox.png",
     notes: [
       "akun seller"
     ],
@@ -455,7 +455,7 @@ const PRICELIST = [
     name: "FlexTV",
     category: "entertainment",
     startingPrice: "11k",
-    logo: "https://img.icons8.com/color/96/play-button-circled.png",
+    logo: "./assets/images/logos/flextv.png",
     notes: [
       "akun seller"
     ],
@@ -470,7 +470,7 @@ const PRICELIST = [
     name: "GagaOOLala",
     category: "entertainment",
     startingPrice: "12k",
-    logo: "https://img.icons8.com/fluency/96/rainbow.png",
+    logo: "./assets/images/logos/gagaoolala.png",
     notes: [
       "akun seller"
     ],
@@ -485,7 +485,7 @@ const PRICELIST = [
     name: "Moviebox",
     category: "entertainment",
     startingPrice: "9k",
-    logo: "https://img.icons8.com/color/96/popcorn.png",
+    logo: "./assets/images/logos/moviebox.png",
     notes: [
       "akun seller"
     ],
@@ -502,7 +502,7 @@ const PRICELIST = [
     name: "ReelShort",
     category: "entertainment",
     startingPrice: "12k",
-    logo: "https://img.icons8.com/color/96/video-call.png",
+    logo: "./assets/images/logos/reelshort.png",
     notes: [
       "akun seller"
     ],
@@ -519,7 +519,7 @@ const PRICELIST = [
     name: "Sunsiroll",
     category: "entertainment",
     startingPrice: "17k",
-    logo: "https://img.icons8.com/color/96/anime.png",
+    logo: "./assets/images/logos/sunsiroll.png",
     notes: [
       "akun seller"
     ],
@@ -534,7 +534,7 @@ const PRICELIST = [
     name: "Viki",
     category: "entertainment",
     startingPrice: "16k",
-    logo: "https://img.icons8.com/color/96/tv.png",
+    logo: "./assets/images/logos/viki.png",
     notes: [
       "akun seller"
     ],
@@ -552,7 +552,7 @@ const PRICELIST = [
     name: "Wibuku",
     category: "entertainment",
     startingPrice: "10k",
-    logo: "https://img.icons8.com/color/96/anime.png",
+    logo: "./assets/images/logos/wibuku.png",
     notes: [
       "akun seller"
     ],
@@ -569,7 +569,7 @@ const PRICELIST = [
     name: "Vision+",
     category: "entertainment",
     startingPrice: "11k",
-    logo: "https://img.icons8.com/color/96/tv-show.png",
+    logo: "./assets/images/logos/vision-paytv.png",
     notes: [
       "akun seller",
       "login email",
@@ -593,7 +593,7 @@ const PRICELIST = [
     name: "Mango TV",
     category: "entertainment",
     startingPrice: "15k",
-    logo: "https://img.icons8.com/color/96/mango.png",
+    logo: "./assets/images/logos/mangotv.png",
     notes: [
       "akun seller"
     ],
@@ -613,7 +613,7 @@ const PRICELIST = [
     name: "Spotify Premium",
     category: "music",
     startingPrice: "16k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/spotify.png",
+    logo: "./assets/images/logos/spotify.png",
     notes: [
       "fullgar = full garansi",
       "nogar = no garansi"
@@ -634,7 +634,7 @@ const PRICELIST = [
     name: "YouTube Premium",
     category: "music",
     startingPrice: "7k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/youtube.png",
+    logo: "./assets/images/logos/youtube.png",
     notes: [
       "acc seller tambahan biaya ask before order",
       "indplan butuh gmail fresh",
@@ -660,7 +660,7 @@ const PRICELIST = [
     name: "Apple Music",
     category: "music",
     startingPrice: "9k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/apple-music.png",
+    logo: "./assets/images/logos/apple-music.png",
     notes: [
       "acc buyer",
       "via invite link"
@@ -679,7 +679,7 @@ const PRICELIST = [
     name: "Deezer",
     category: "music",
     startingPrice: "10k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/deezer.png",
+    logo: "./assets/images/logos/deezer.png",
     notes: [
       "acc buyer wajib fresh"
     ],
@@ -696,7 +696,7 @@ const PRICELIST = [
     name: "ChatGPT",
     category: "education",
     startingPrice: "9k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/chatgpt.png",
+    logo: "./assets/images/logos/chatgpt-go.png",
     notes: [
       "akun seller",
       "plus 8u / go 8u & 5u"
@@ -727,7 +727,7 @@ const PRICELIST = [
     name: "Perplexity AI",
     category: "education",
     startingPrice: "20k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/perplexity.png",
+    logo: "./assets/images/logos/perplexity.png",
     notes: [
       "akun seller",
       "full garansi"
@@ -746,7 +746,7 @@ const PRICELIST = [
     name: "Gemini",
     category: "education",
     startingPrice: "15k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/gemini.png",
+    logo: "./assets/images/logos/gemini.png",
     notes: [
       "invite email",
       "akun seller +3k /buyer",
@@ -765,7 +765,7 @@ const PRICELIST = [
     name: "Zoom Pro",
     category: "education",
     startingPrice: "11k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/zoom.png",
+    logo: "./assets/images/logos/zoom.png",
     notes: [
       "akun private 100 peserta"
     ],
@@ -782,7 +782,7 @@ const PRICELIST = [
     name: "Duolingo Super",
     category: "education",
     startingPrice: "8k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/duolingo.png",
+    logo: "./assets/images/logos/duolingo-super.png",
     notes: [
       "famplan",
       "full garansi"
@@ -800,7 +800,7 @@ const PRICELIST = [
     name: "Microsoft 365",
     category: "education",
     startingPrice: "10k",
-    logo: "https://img.icons8.com/color/96/microsoft-365.png",
+    logo: "./assets/images/logos/microsoft-365.png",
     notes: [
       "via invite famplan"
     ],
@@ -816,7 +816,7 @@ const PRICELIST = [
     name: "WPS Office",
     category: "education",
     startingPrice: "17k",
-    logo: "https://img.icons8.com/color/96/file.png",
+    logo: "./assets/images/logos/wps.png",
     notes: [
       "akun seller"
     ],
@@ -835,7 +835,7 @@ const PRICELIST = [
     name: "Grammarly",
     category: "education",
     startingPrice: "16k",
-    logo: "https://img.icons8.com/color/96/grammarly.png",
+    logo: "./assets/images/logos/grammarly.png",
     notes: [
       "akun seller/buyer",
       "full garansi"
@@ -854,7 +854,7 @@ const PRICELIST = [
     name: "QuillBot",
     category: "education",
     startingPrice: "17k",
-    logo: "https://img.icons8.com/fluency/96/quill.png",
+    logo: "./assets/images/logos/quillbot.png",
     notes: [
       "akun seller"
     ],
@@ -869,7 +869,7 @@ const PRICELIST = [
     name: "Scribd",
     category: "education",
     startingPrice: "6k",
-    logo: "https://img.icons8.com/color/96/scribd.png",
+    logo: "./assets/images/logos/scribd.png",
     notes: [
       "akun seller"
     ],
@@ -887,7 +887,7 @@ const PRICELIST = [
     name: "Wattpad Premium",
     category: "education",
     startingPrice: "12k",
-    logo: "https://img.icons8.com/color/96/wattpad.png",
+    logo: "./assets/images/logos/wattpad.png",
     notes: [
       "akun seller"
     ],
@@ -903,7 +903,7 @@ const PRICELIST = [
     name: "Fizzo Novel",
     category: "education",
     startingPrice: "10,5k",
-    logo: "https://img.icons8.com/color/96/book-reading.png",
+    logo: "./assets/images/logos/fizzo.png",
     notes: [
       "akun seller"
     ],
@@ -919,7 +919,7 @@ const PRICELIST = [
     name: "Kilonotes",
     category: "education",
     startingPrice: "21k",
-    logo: "https://img.icons8.com/fluency/96/note.png",
+    logo: "./assets/images/logos/kilonotes.png",
     notes: [
       "akun seller"
     ],
@@ -934,7 +934,7 @@ const PRICELIST = [
     name: "GoodNotes",
     category: "education",
     startingPrice: "25k",
-    logo: "https://img.icons8.com/fluency/96/note.png",
+    logo: "./assets/images/logos/goodnotes.png",
     notes: [
       "akun seller"
     ],
@@ -949,7 +949,7 @@ const PRICELIST = [
     name: "Brainly Plus",
     category: "education",
     startingPrice: "24k",
-    logo: "https://img.icons8.com/color/96/brain.png",
+    logo: "./assets/images/logos/brainly.png",
     notes: [
       "akun seller"
     ],
@@ -964,7 +964,7 @@ const PRICELIST = [
     name: "Mathway",
     category: "education",
     startingPrice: "16k",
-    logo: "https://img.icons8.com/color/96/calculator.png",
+    logo: "./assets/images/logos/mathway.png",
     notes: [
       "akun seller"
     ],
@@ -981,7 +981,7 @@ const PRICELIST = [
     name: "Canva Pro",
     category: "editing",
     startingPrice: "4k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/canva.png",
+    logo: "./assets/images/logos/canva.png",
     notes: [
       "akun buyer",
       "no fee untuk design template"
@@ -1006,7 +1006,7 @@ const PRICELIST = [
     name: "CapCut Pro",
     category: "editing",
     startingPrice: "7k",
-    logo: "https://img.icons8.com/color/96/capcut.png",
+    logo: "./assets/images/logos/capcut.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1027,7 +1027,7 @@ const PRICELIST = [
     name: "Ibis Paint X",
     category: "editing",
     startingPrice: "19k",
-    logo: "https://img.icons8.com/color/96/paint-palette.png",
+    logo: "./assets/images/logos/ibis-paint.png",
     notes: [
       "akun seller",
       "support iOS / Android"
@@ -1043,7 +1043,7 @@ const PRICELIST = [
     name: "Mojo Stories",
     category: "editing",
     startingPrice: "25k",
-    logo: "https://img.icons8.com/color/96/sparkling.png",
+    logo: "./assets/images/logos/mojo.png",
     notes: [
       "akun seller"
     ],
@@ -1058,7 +1058,7 @@ const PRICELIST = [
     name: "Dazzcam",
     category: "editing",
     startingPrice: "15k",
-    logo: "https://img.icons8.com/color/96/camera.png",
+    logo: "./assets/images/logos/dazzcam.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1074,7 +1074,7 @@ const PRICELIST = [
     name: "Meitu VIP",
     category: "editing",
     startingPrice: "8k",
-    logo: "https://img.icons8.com/color/96/face-id.png",
+    logo: "./assets/images/logos/meitu.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1095,7 +1095,7 @@ const PRICELIST = [
     name: "Wink",
     category: "editing",
     startingPrice: "10k",
-    logo: "https://img.icons8.com/color/96/sparkling.png",
+    logo: "./assets/images/logos/wink.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1115,7 +1115,7 @@ const PRICELIST = [
     name: "PicsArt",
     category: "editing",
     startingPrice: "6k",
-    logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/picsart.png",
+    logo: "./assets/images/logos/picsart.png",
     notes: [
       "akun dari seller",
       "support ios dan andro"
@@ -1134,7 +1134,7 @@ const PRICELIST = [
     name: "Alight Motion",
     category: "editing",
     startingPrice: "2k",
-    logo: "https://img.icons8.com/color/96/film-reel.png",
+    logo: "./assets/images/logos/alight-motion.png",
     notes: [
       "akun seller",
       "login via google/link",
@@ -1156,7 +1156,7 @@ const PRICELIST = [
     name: "VSCO",
     category: "editing",
     startingPrice: "4k",
-    logo: "https://img.icons8.com/ios-filled/100/vsco.png",
+    logo: "./assets/images/logos/vsco.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1178,7 +1178,7 @@ const PRICELIST = [
     name: "OldRoll",
     category: "editing",
     startingPrice: "13k",
-    logo: "https://img.icons8.com/color/96/slr-camera.png",
+    logo: "./assets/images/logos/oldroll.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1194,7 +1194,7 @@ const PRICELIST = [
     name: "Polarr",
     category: "editing",
     startingPrice: "11k",
-    logo: "https://img.icons8.com/color/96/photo-editor.png",
+    logo: "./assets/images/logos/polar.png",
     notes: [
       "akun seller",
       "need email buyer"
@@ -1212,7 +1212,7 @@ const PRICELIST = [
     name: "Getcontact Premium",
     category: "others",
     startingPrice: "18k",
-    logo: "https://img.icons8.com/color/96/contact-details.png",
+    logo: "./assets/images/logos/getcontact.png",
     notes: [
       "aktivasi/ppj",
       "no wa = no gtc",
@@ -1229,7 +1229,7 @@ const PRICELIST = [
     name: "VPN Premium",
     category: "others",
     startingPrice: "Chat Admin",
-    logo: "https://img.icons8.com/color/96/vpn.png",
+    logo: "./assets/images/logos/vpn-custom.svg",
     notes: [
       "tanya pl ke admin"
     ],
@@ -1244,7 +1244,7 @@ const PRICELIST = [
     name: "Game Top Up & Pass",
     category: "others",
     startingPrice: "Chat Admin",
-    logo: "https://img.icons8.com/color/96/game-controller.png",
+    logo: "./assets/images/logos/game-custom.svg",
     notes: [
       "tanya pl ke admin"
     ],
@@ -1256,25 +1256,25 @@ const PRICELIST = [
   }
 ];
 
-// Bukti Transaksi Asli (Proof) - Thumbnail Kompak dengan Nama & Waktu
+// Bukti Transaksi Asli (Proof) - Thumbnail Kompak dengan Nama & Waktu (Terurut Tanggal & Waktu)
 const PROOF_ITEMS = [
   {
     id: 1,
-    title: "Netflix Premium",
-    time: "07 Sep 2026 • 21:21 WIB",
-    image: "./assets/images/proof/testi1.png"
-  },
-  {
-    id: 2,
     title: "Canva Lifetime",
     time: "07 Sep 2026 • 08:48 WIB",
     image: "./assets/images/proof/testi2.png"
   },
   {
-    id: 3,
+    id: 2,
     title: "Meitu VIP+",
     time: "07 Sep 2026 • 21:13 WIB",
     image: "./assets/images/proof/testi3.png"
+  },
+  {
+    id: 3,
+    title: "Netflix Premium",
+    time: "07 Sep 2026 • 21:21 WIB",
+    image: "./assets/images/proof/testi1.png"
   },
   {
     id: 4,
@@ -1291,13 +1291,145 @@ const PROOF_ITEMS = [
   {
     id: 6,
     title: "Netflix",
-    time: "02 Okt 2026 • 20:15 WIB",
-    image: "./assets/images/proof/Testi 6.jpg"
+    time: "02 Okt 2026 • 20:09 WIB",
+    image: "./assets/images/proof/Netflix 2 okt.jpg"
   },
   {
     id: 7,
     title: "Netflix",
+    time: "02 Okt 2026 • 20:15 WIB",
+    image: "./assets/images/proof/Testi 6.jpg"
+  },
+  {
+    id: 8,
+    title: "Netflix",
+    time: "02 Okt 2026 • 20:19 WIB",
+    image: "./assets/images/proof/Netflix 2 okt 2.jpg"
+  },
+  {
+    id: 9,
+    title: "Netflix",
     time: "03 Okt 2026 • 08:33 WIB",
     image: "./assets/images/proof/Testi7.jpg"
+  },
+  {
+    id: 10,
+    title: "Cek Turnitin",
+    time: "13 Okt 2026 • 10:01 WIB",
+    image: "./assets/images/proof/Cek turnitin 13 okt.jpg"
+  },
+  {
+    id: 11,
+    title: "CapCut Pro",
+    time: "13 Okt 2026 • 10:11 WIB",
+    image: "./assets/images/proof/Capcut 13 okt.jpg"
+  },
+  {
+    id: 12,
+    title: "Cek Turnitin",
+    time: "14 Okt 2026 • 09:20 WIB",
+    image: "./assets/images/proof/Cek turnitin 14 okt.jpg"
+  },
+  {
+    id: 13,
+    title: "Meitu VIP+",
+    time: "14 Okt 2026 • 11:02 WIB",
+    image: "./assets/images/proof/Meitu 14 okt.jpg"
+  },
+  {
+    id: 14,
+    title: "Canva Pro",
+    time: "14 Okt 2026 • 11:56 WIB",
+    image: "./assets/images/proof/Camva 14 okt.jpg"
+  },
+  {
+    id: 15,
+    title: "CapCut Pro",
+    time: "14 Okt 2026 • 12:18 WIB",
+    image: "./assets/images/proof/Capcut 14 okt.jpg"
+  },
+  {
+    id: 16,
+    title: "Joki Edit Video",
+    time: "14 Okt 2026 • 14:30 WIB",
+    image: "./assets/images/proof/Joki edit video 14 okt.jpg"
+  },
+  {
+    id: 17,
+    title: "Cek Turnitin",
+    time: "16 Okt 2026 • 09:47 WIB",
+    image: "./assets/images/proof/Turnitin 12 nov 2.jpg"
+  },
+  {
+    id: 18,
+    title: "Cek Turnitin",
+    time: "16 Okt 2026 • 10:05 WIB",
+    image: "./assets/images/proof/Tyrnitin 16 okt.jpg"
+  },
+  {
+    id: 19,
+    title: "CapCut Pro",
+    time: "20 Okt 2026 • 16:24 WIB",
+    image: "./assets/images/proof/Capcut 20 okt.jpg"
+  },
+  {
+    id: 20,
+    title: "Netflix",
+    time: "26 Okt 2026 • 12:46 WIB",
+    image: "./assets/images/proof/Netflix 26 okt.jpg"
+  },
+  {
+    id: 21,
+    title: "Netflix",
+    time: "31 Okt 2026 • 10:38 WIB",
+    image: "./assets/images/proof/Netflix 31 okt 2.jpg"
+  },
+  {
+    id: 22,
+    title: "Netflix",
+    time: "31 Okt 2026 • 11:41 WIB",
+    image: "./assets/images/proof/Netflix 31 okt.jpg"
+  },
+  {
+    id: 23,
+    title: "Netflix",
+    time: "01 Nov 2026 • 20:03 WIB",
+    image: "./assets/images/proof/Netflix 1 nov.jpg"
+  },
+  {
+    id: 24,
+    title: "Netflix",
+    time: "12 Nov 2026 • 11:26 WIB",
+    image: "./assets/images/proof/Netflix 12 nov.jpg"
+  },
+  {
+    id: 25,
+    title: "Cek Turnitin",
+    time: "12 Nov 2026 • 13:25 WIB",
+    image: "./assets/images/proof/Cek Turnitin 12 nov.jpg"
+  },
+  {
+    id: 26,
+    title: "Cek Turnitin",
+    time: "12 Nov 2026 • 22:12 WIB",
+    image: "./assets/images/proof/Turnitin 12 nov.jpg"
+  },
+  {
+    id: 27,
+    title: "Cek Turnitin",
+    time: "13 Nov 2026 • 10:53 WIB",
+    image: "./assets/images/proof/Turnitin 13 nov.jpg"
+  },
+  {
+    id: 28,
+    title: "WeTV",
+    time: "14 Nov 2026 • 17:15 WIB",
+    image: "./assets/images/proof/Wetv 14 nov.jpg"
+  },
+  {
+    id: 29,
+    title: "Vidio",
+    time: "18 Nov 2026 • 15:12 WIB",
+    image: "./assets/images/proof/Vidio 18 nov.jpg"
   }
 ];
