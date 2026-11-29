@@ -2,9 +2,10 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>allyouneed - Pricelist, Contact & Proof</title>
   <meta name="description" content="Pricelist, kontak WhatsApp, dan bukti transaksi allyouneed by Al." />
+  <meta name="theme-color" content="#3B82F6" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="./assets/images/owner.jpg">
@@ -20,23 +21,59 @@
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Clean Pastel Carrd Stylesheet -->
+  <!-- Blue Pastel Aesthetic Carrd Stylesheet -->
   <link rel="stylesheet" href="./assets/css/style.css" />
 </head>
 <body>
 
+  <!-- ANIMATED AMBIENT BLUE ORBS -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-1"></span>
+    <span class="ambient-orb orb-2"></span>
+    <span class="ambient-orb orb-3"></span>
+  </div>
+
+  <!-- SPLASH SCREEN -->
+  <div id="splashScreen" class="splash-screen" onclick="dismissSplashScreen()">
+    <div class="splash-glow" aria-hidden="true"></div>
+    <div class="splash-card">
+      <div class="splash-avatar-ring">
+        <img
+          src="./assets/images/owner.jpg"
+          alt="allyouneed"
+          class="splash-avatar-img"
+        />
+        <span class="splash-sparkle s1"><i class="fa-solid fa-star"></i></span>
+      </div>
+      <div class="splash-title store-name-text">allyouneed</div>
+      <div class="splash-handle store-handle-text">@allyouneed</div>
+      <p class="splash-subtitle store-bio-text">welcome to allyouneed! happy shopping!</p>
+      <div class="splash-loader">
+        <div class="splash-loader-bar"></div>
+      </div>
+      <div class="splash-hint">tap anywhere to enter</div>
+    </div>
+  </div>
+
   <!-- CENTERED CARRD WRAPPER -->
   <div class="carrd-wrapper">
     <main class="carrd-main" role="main">
-      
-      <!-- TOP BANNER & PROFILE (FOTO PEMILIK TOKO) -->
+
+      <!-- TOP BANNER & PROFILE (COMPACT MOBILE HERO) -->
       <header class="carrd-header-banner">
-        
-        <!-- Avatar Foto Kucing Pita Asli dari User -->
+        <div class="header-shimmer" aria-hidden="true"></div>
+
+        <!-- Status Badge -->
+        <div class="carrd-status-pill">
+          <span class="status-dot"></span>
+          <span class="working-hours-text">08:00 - 23:00 WIB</span>
+        </div>
+
+        <!-- Avatar Foto Pemilik Toko -->
         <div class="carrd-avatar-container">
-          <img 
-            src="./assets/images/owner.jpg" 
-            alt="Foto Al - allyouneed" 
+          <img
+            src="./assets/images/owner.jpg"
+            alt="Foto Al - allyouneed"
             class="carrd-avatar-img"
           />
         </div>
@@ -49,40 +86,56 @@
           @allyouneed
         </span>
 
-        <!-- Bio Sambutan Bersih -->
+        <!-- Bio Sambutan -->
         <p class="carrd-bio store-bio-text">
-          welcome to allyouneed! pusat app & akun premium murah, kilat & bergaransi.
+          welcome to allyouneed! happy shopping!
         </p>
+
+        <!-- Highlight Trust Strip -->
+        <div class="carrd-trust-strip">
+          <span><i class="fa-solid fa-bolt"></i> Kilat 1-30 Menit</span>
+          <span><i class="fa-solid fa-shield-halved"></i> Full Garansi</span>
+          <span><i class="fa-solid fa-check-double"></i> 100% Legal</span>
+        </div>
       </header>
 
-      <!-- 3 TABS UTAMA (PRICELIST, CONTACT, PROOF) -->
-      <nav class="carrd-tabs-nav">
+      <!-- 3 TABS UTAMA (STICKY ON SCROLL) -->
+      <nav class="carrd-tabs-nav" aria-label="Navigasi utama">
         <button class="carrd-tab-btn active" data-tab="pricelist">
-          <i class="fa-solid fa-list-ul text-[#FF477E]"></i>
+          <i class="fa-solid fa-grip text-[#2563EB]"></i>
           <span>Pricelist</span>
         </button>
         <button class="carrd-tab-btn" data-tab="contact">
-          <i class="fa-brands fa-whatsapp text-[#25D366]"></i>
+          <i class="fa-brands fa-whatsapp text-[#16A34A]"></i>
           <span>Contact</span>
         </button>
         <button class="carrd-tab-btn" data-tab="proof">
-          <i class="fa-solid fa-shield-halved text-[#FF8DA1]"></i>
+          <i class="fa-solid fa-shield-halved text-[#0284C7]"></i>
           <span>Proof</span>
         </button>
       </nav>
 
-      <!-- ================= TAB 1: PRICELIST (KOMPAK ACCORDION) ================= -->
+      <!-- ================= TAB 1: PRICELIST (COMPACT GRID + BOTTOM SHEET) ================= -->
       <section id="tab-pricelist" class="carrd-tab-pane active">
-        
-        <!-- Live Search Input -->
-        <div class="carrd-search-bar">
-          <i class="fa-solid fa-magnifying-glass carrd-search-icon"></i>
-          <input 
-            type="text" 
-            id="carrdSearchInput" 
-            class="carrd-search-input" 
-            placeholder="Cari aplikasi (Netflix, Canva, Viu, CapCut)..." 
-          />
+
+        <!-- Search Bar + View Toggle -->
+        <div class="carrd-search-row">
+          <div class="carrd-search-bar">
+            <i class="fa-solid fa-magnifying-glass carrd-search-icon"></i>
+            <input
+              type="text"
+              id="carrdSearchInput"
+              class="carrd-search-input"
+              placeholder="Cari aplikasi (Netflix, Canva, Viu, CapCut)..."
+              autocomplete="off"
+            />
+            <button id="clearSearchBtn" class="carrd-clear-btn hidden" onclick="clearSearchInput()" aria-label="Hapus pencarian">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <button id="viewModeToggle" class="carrd-view-toggle" onclick="toggleViewMode()" title="Ganti tampilan Grid / List" aria-label="Ganti tampilan">
+            <i class="fa-solid fa-list-ul"></i>
+          </button>
         </div>
 
         <!-- Filter Pill Kategori -->
@@ -90,7 +143,13 @@
           <!-- Rendered dynamically by main.js -->
         </div>
 
-        <!-- Konten Accordion Produk -->
+        <!-- Info Tip Singkat -->
+        <div class="carrd-quick-tip">
+          <i class="fa-solid fa-hand-pointer"></i>
+          <span>Tap logo aplikasi untuk lihat daftar harga & catatan</span>
+        </div>
+
+        <!-- Konten Produk -->
         <div id="pricelistContent">
           <!-- Rendered dynamically by main.js -->
         </div>
@@ -113,10 +172,10 @@
 
       <!-- FOOTER BERSIH & RAPI -->
       <footer class="carrd-footer">
-        <div class="font-bold text-[#3B2433]">
+        <div class="font-bold text-[#0F2744]">
           allyouneed • by Al
         </div>
-        <div class="text-[10px] text-[#A68698] mt-0.5">
+        <div class="text-[10px] text-[#6482A3] mt-0.5">
           100% Legal & Bergaransi • Hosted on GitHub Pages Free
         </div>
       </footer>
@@ -124,19 +183,35 @@
     </main>
   </div>
 
-  <!-- LIGHTBOX MODAL (ZOOM BUKTI TRANSAKSI) -->
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button id="backToTopBtn" class="back-to-top-btn" onclick="scrollToTopSmooth()" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+    <span>Atas</span>
+  </button>
+
+  <!-- APP DETAIL BOTTOM SHEET MODAL (ANTI-SCROLL PANJANG) -->
+  <div id="appDetailModal" class="sheet-modal" onclick="closeAppModal()">
+    <div class="sheet-content" onclick="event.stopPropagation()">
+      <div class="sheet-handle-bar" aria-hidden="true"><span></span></div>
+      <div id="appDetailBody">
+        <!-- Rendered dynamically by main.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL (ZOOM BUKTI TRANSAKSI & QRIS) -->
   <div id="lightboxModal" class="lightbox-modal" onclick="closeLightboxModal()">
     <div class="lightbox-content" onclick="event.stopPropagation()">
-      <div class="flex items-center justify-between pb-2 mb-2 border-b border-pink-100">
-        <div class="font-bold text-xs text-[#3B2433]" id="lightboxCaption">
+      <div class="flex items-center justify-between pb-2 mb-2 border-b border-blue-100">
+        <div class="font-bold text-xs text-[#0F2744]" id="lightboxCaption">
           Bukti Transaksi
         </div>
-        <button onclick="closeLightboxModal()" class="w-6 h-6 rounded-full bg-pink-100 hover:bg-pink-200 text-[#FF477E] flex items-center justify-center text-xs transition-colors">
+        <button onclick="closeLightboxModal()" class="w-7 h-7 rounded-full bg-blue-50 hover:bg-blue-100 text-[#2563EB] flex items-center justify-center text-xs transition-colors">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
       <img id="lightboxImg" src="" alt="Bukti Transaksi" />
-      <div class="text-[10px] text-center text-[#8C6A7D] mt-2">
+      <div class="text-[10px] text-center text-[#577696] mt-2">
         Terverifikasi oleh allyouneed
       </div>
     </div>
@@ -144,8 +219,8 @@
 
   <!-- TOAST NOTIFICATION -->
   <div id="toast">
-    <i class="fa-solid fa-check text-green-400"></i>
-    <span id="toastText">Nomor berhasil disalin!</span>
+    <i class="fa-solid fa-check text-sky-400"></i>
+    <span id="toastText">Berhasil disalin!</span>
   </div>
 
   <!-- SCRIPTS -->
