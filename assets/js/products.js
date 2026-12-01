@@ -606,6 +606,114 @@ const PRICELIST = [
       ]}
     ]
   },
+  {
+    id: "apple-tv",
+    name: "Apple TV",
+    category: "entertainment",
+    startingPrice: "28k",
+    logo: "./assets/images/logos/apple-tv.png",
+    notes: [
+      "web only"
+    ],
+    variants: [
+      { type: "Sharing 3U", items: [
+        { duration: "1 Bulan", price: "28k" }
+      ]},
+      { type: "Priv", items: [
+        { duration: "1 Bulan", price: "40k" }
+      ]}
+    ]
+  },
+  {
+    id: "dramawave",
+    name: "DramaWave",
+    category: "entertainment",
+    startingPrice: "26k",
+    logo: "./assets/images/logos/dramawave.png",
+    notes: [
+      "web only"
+    ],
+    variants: [
+      { type: "Priv", items: [
+        { duration: "1 Bulan", price: "26k" }
+      ]}
+    ]
+  },
+  {
+    id: "maxstream",
+    name: "MAXstream",
+    category: "entertainment",
+    startingPrice: "67k",
+    logo: "./assets/images/logos/maxstream.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "67k" }
+      ]}
+    ]
+  },
+  {
+    id: "mola-tv",
+    name: "Mola TV",
+    category: "entertainment",
+    startingPrice: "65k",
+    logo: "./assets/images/logos/mola-tv.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "65k" }
+      ]}
+    ]
+  },
+  {
+    id: "permen-comic",
+    name: "Permen Comic",
+    category: "entertainment",
+    startingPrice: "12k",
+    logo: "./assets/images/logos/permen-comic.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "12k" }
+      ]}
+    ]
+  },
+  {
+    id: "rcti",
+    name: "RCTI+",
+    category: "entertainment",
+    startingPrice: "39k",
+    logo: "./assets/images/logos/rcti.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "39k" }
+      ]}
+    ]
+  },
+  {
+    id: "reels-drama",
+    name: "Reels Drama",
+    category: "entertainment",
+    startingPrice: "94k",
+    logo: "./assets/images/logos/reels-drama.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "94k" }
+      ]}
+    ]
+  },
 
   // ==================== MUSIC ====================
   {
@@ -743,9 +851,9 @@ const PRICELIST = [
   },
   {
     id: "gemini",
-    name: "Gemini",
+    name: "Gemini AI",
     category: "education",
-    startingPrice: "15k",
+    startingPrice: "10k",
     logo: "./assets/images/logos/gemini.png",
     notes: [
       "invite email",
@@ -753,10 +861,17 @@ const PRICELIST = [
       "full garansi"
     ],
     variants: [
+      { type: "Plan Plus", items: [
+        { duration: "1 Bulan", price: "10k" },
+        { duration: "2 Bulan", price: "13k" },
+        { duration: "3 Bulan", price: "19k" },
+        { duration: "1 Tahun", price: "45k" }
+      ]},
       { type: "Pro", items: [
-        { duration: "1 bulan", price: "15k" },
-        { duration: "2 bulan", price: "21k" },
-        { duration: "3 bulan", price: "29k" }
+        { duration: "1 Bulan", price: "15k" },
+        { duration: "2 Bulan", price: "23k" },
+        { duration: "3 Bulan", price: "40k" },
+        { duration: "1 Tahun", price: "64k" }
       ]}
     ]
   },
@@ -974,6 +1089,148 @@ const PRICELIST = [
       ]}
     ]
   },
+  {
+    id: "claude-ai",
+    name: "Claude AI",
+    category: "education",
+    startingPrice: "21k",
+    logo: "./assets/images/logos/claude-ai.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Sharing 5U", items: [
+        { duration: "1 Hari", price: "21.000" },
+        { duration: "3 Hari", price: "40.000" },
+        { duration: "7 Hari", price: "65.000" },
+        { duration: "1 Bulan", price: "124.000" }
+      ]},
+      { type: "Sharing 3U", items: [
+        { duration: "1 Hari", price: "28.000" },
+        { duration: "2 Hari", price: "44.000" },
+        { duration: "3 Hari", price: "57.000" },
+        { duration: "5 Hari", price: "70.000" },
+        { duration: "7 Hari", price: "82.000" },
+        { duration: "1 Bulan", price: "163.000" }
+      ]},
+      { type: "Sharing 2U", items: [
+        { duration: "1 Hari", price: "38.000" },
+        { duration: "2 Hari", price: "55.000" },
+        { duration: "3 Hari", price: "67.000" },
+        { duration: "7 Hari", price: "94.000" },
+        { duration: "1 Bulan", price: "199.000" }
+      ]},
+      { type: "Priv", items: [
+        { duration: "1 Hari", price: "51.000" },
+        { duration: "3 Hari", price: "139.000" },
+        { duration: "7 Hari", price: "164.000" },
+        { duration: "1 Bulan (Invite)", price: "337.000" },
+        { duration: "1 Bulan (Plan Pro)", price: "369.000" }
+      ]}
+    ]
+  },
+  {
+    id: "blackbox-ai",
+    name: "Blackbox AI",
+    category: "education",
+    startingPrice: "55k",
+    logo: "./assets/images/logos/blackbox-ai.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Sharing 3U", items: [
+        { duration: "7 Hari", price: "55k" },
+        { duration: "1 Bulan", price: "140k" }
+      ]}
+    ]
+  },
+  {
+    id: "camscanner",
+    name: "CamScanner",
+    category: "education",
+    startingPrice: "15k",
+    logo: "./assets/images/logos/camscanner.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Sharing", items: [
+        { duration: "1 Bulan", price: "15k" },
+        { duration: "1 Tahun", price: "25k" }
+      ]},
+      { type: "Priv", items: [
+        { duration: "1 Bulan", price: "29k" },
+        { duration: "1 Tahun", price: "34k" }
+      ]}
+    ]
+  },
+  {
+    id: "grok-ai",
+    name: "Grok AI",
+    category: "education",
+    startingPrice: "10k",
+    logo: "./assets/images/logos/grok-ai.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Priv", items: [
+        { duration: "3 Hari", price: "10k" },
+        { duration: "7 Hari", price: "16k" }
+      ]},
+      { type: "Sharing Super Heavy", items: [
+        { duration: "1 Bulan (No Gar)", price: "30k" },
+        { duration: "1 Bulan (Full Gar)", price: "48k" }
+      ]}
+    ]
+  },
+  {
+    id: "ilovepdf",
+    name: "iLovePDF",
+    category: "education",
+    startingPrice: "7k",
+    logo: "./assets/images/logos/ilovepdf.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "7k" },
+        { duration: "1 Tahun", price: "19k" }
+      ]}
+    ]
+  },
+  {
+    id: "leonardo-ai",
+    name: "Leonardo AI",
+    category: "education",
+    startingPrice: "22k",
+    logo: "./assets/images/logos/leonardo-ai.png",
+    notes: [
+      "8.500 credits"
+    ],
+    variants: [
+      { type: "Priv", items: [
+        { duration: "1 Bulan", price: "22k" }
+      ]}
+    ]
+  },
+  {
+    id: "muse-ai",
+    name: "Muse AI",
+    category: "education",
+    startingPrice: "24k",
+    logo: "./assets/images/logos/muse-ai.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Private", items: [
+        { duration: "1 Bulan", price: "24k" }
+      ]}
+    ]
+  },
 
   // ==================== EDITING & PHOTO ====================
   {
@@ -1026,7 +1283,7 @@ const PRICELIST = [
     id: "ibis-paint",
     name: "Ibis Paint X",
     category: "editing",
-    startingPrice: "19k",
+    startingPrice: "12k",
     logo: "./assets/images/logos/ibis-paint.png",
     notes: [
       "akun seller",
@@ -1035,6 +1292,14 @@ const PRICELIST = [
     variants: [
       { type: "Premium (iOS/Android)", items: [
         { duration: "1 Tahun", price: "19k" }
+      ]},
+      { type: "Andro", items: [
+        { duration: "6 Bulan", price: "12k" },
+        { duration: "1 Tahun", price: "22k" }
+      ]},
+      { type: "iOS", items: [
+        { duration: "6 Bulan", price: "15k" },
+        { duration: "1 Tahun", price: "25k" }
       ]}
     ]
   },
@@ -1057,15 +1322,15 @@ const PRICELIST = [
     id: "dazzcam",
     name: "Dazzcam",
     category: "editing",
-    startingPrice: "15k",
+    startingPrice: "19k",
     logo: "./assets/images/logos/dazzcam.png",
     notes: [
       "akun seller",
       "need email buyer"
     ],
     variants: [
-      { type: "iOS", items: [
-        { duration: "Lifetime", price: "15k" }
+      { type: "Lifetime", items: [
+        { duration: "Lifetime", price: "19k" }
       ]}
     ]
   },
@@ -1073,20 +1338,28 @@ const PRICELIST = [
     id: "meitu",
     name: "Meitu VIP",
     category: "editing",
-    startingPrice: "8k",
+    startingPrice: "7k",
     logo: "./assets/images/logos/meitu.png",
     notes: [
       "akun seller",
       "need email buyer"
     ],
     variants: [
-      { type: "VIP", items: [
-        { duration: "7 hari andro", price: "8k" },
-        { duration: "7 hari ios", price: "9k" },
-        { duration: "1 bulan andro", price: "17k" }
+      { type: "Private VIP", items: [
+        { duration: "7 Hari", price: "10k" },
+        { duration: "14 Hari", price: "14k" }
       ]},
-      { type: "VIP+", items: [
-        { duration: "1 bulan andro/ios", price: "38k" }
+      { type: "Sharing VIP", items: [
+        { duration: "7 Hari", price: "7k" },
+        { duration: "14 Hari", price: "12k" }
+      ]},
+      { type: "Priv VIP+", items: [
+        { duration: "7 Hari", price: "11k" },
+        { duration: "14 Hari", price: "19k" }
+      ]},
+      { type: "Sharing VIP+", items: [
+        { duration: "7 Hari", price: "9k" },
+        { duration: "14 Hari", price: "13k" }
       ]}
     ]
   },
@@ -1094,19 +1367,28 @@ const PRICELIST = [
     id: "wink",
     name: "Wink",
     category: "editing",
-    startingPrice: "10k",
+    startingPrice: "7k",
     logo: "./assets/images/logos/wink.png",
     notes: [
       "akun seller",
       "need email buyer"
     ],
     variants: [
-      { type: "Android", items: [
-        { duration: "7 hari", price: "10k" },
-        { duration: "1 bulan", price: "18k" }
+      { type: "Private VIP", items: [
+        { duration: "7 Hari", price: "10k" },
+        { duration: "14 Hari", price: "14k" }
       ]},
-      { type: "iOS", items: [
-        { duration: "7 hari", price: "11k" }
+      { type: "Sharing VIP", items: [
+        { duration: "7 Hari", price: "7k" },
+        { duration: "14 Hari", price: "10k" }
+      ]},
+      { type: "Priv VIP+", items: [
+        { duration: "7 Hari", price: "11k" },
+        { duration: "14 Hari", price: "15k" }
+      ]},
+      { type: "Sharing VIP+", items: [
+        { duration: "7 Hari", price: "9k" },
+        { duration: "14 Hari", price: "12k" }
       ]}
     ]
   },
@@ -1114,18 +1396,20 @@ const PRICELIST = [
     id: "picsart",
     name: "PicsArt",
     category: "editing",
-    startingPrice: "6k",
+    startingPrice: "7k",
     logo: "./assets/images/logos/picsart.png",
     notes: [
       "akun dari seller",
       "support ios dan andro"
     ],
     variants: [
-      { type: "Share", items: [
-        { duration: "1 bulan", price: "6k" }
+      { type: "Sharing", items: [
+        { duration: "7 Hari", price: "7k" },
+        { duration: "1 Bulan", price: "13k" }
       ]},
-      { type: "Private", items: [
-        { duration: "1 bulan", price: "9k" }
+      { type: "Priv", items: [
+        { duration: "7 Hari", price: "15k" },
+        { duration: "1 Bulan", price: "21k" }
       ]}
     ]
   },
@@ -1133,7 +1417,7 @@ const PRICELIST = [
     id: "alight-motion",
     name: "Alight Motion",
     category: "editing",
-    startingPrice: "2k",
+    startingPrice: "5k",
     logo: "./assets/images/logos/alight-motion.png",
     notes: [
       "akun seller",
@@ -1141,13 +1425,13 @@ const PRICELIST = [
       "need email buyer"
     ],
     variants: [
-      { type: "Share", items: [
-        { duration: "1 bulan", price: "2k" },
-        { duration: "1 tahun", price: "4k" }
+      { type: "Sharing", items: [
+        { duration: "1 Bulan", price: "5k" },
+        { duration: "1 Tahun", price: "15k" }
       ]},
-      { type: "Private", items: [
-        { duration: "1 bulan", price: "3k" },
-        { duration: "1 tahun", price: "5k" }
+      { type: "Priv", items: [
+        { duration: "1 Bulan", price: "8k" },
+        { duration: "1 Tahun", price: "18k" }
       ]}
     ]
   },
@@ -1162,14 +1446,15 @@ const PRICELIST = [
       "need email buyer"
     ],
     variants: [
-      { type: "Android", items: [
-        { duration: "1 bulan", price: "4k" },
-        { duration: "3 bulan", price: "6k" },
-        { duration: "6 bulan", price: "8k" },
-        { duration: "1 tahun", price: "11k" }
+      { type: "Plan Plus Andro", items: [
+        { duration: "1 Bulan", price: "4k" },
+        { duration: "3 Bulan", price: "6k" },
+        { duration: "6 Bulan", price: "8k" },
+        { duration: "1 Tahun", price: "15k" }
       ]},
-      { type: "iOS", items: [
-        { duration: "1 tahun", price: "12k" }
+      { type: "Plan Pro (iOS)", items: [
+        { duration: "6 Bulan", price: "15k" },
+        { duration: "1 Tahun", price: "20k" }
       ]}
     ]
   },
@@ -1177,15 +1462,15 @@ const PRICELIST = [
     id: "oldroll",
     name: "OldRoll",
     category: "editing",
-    startingPrice: "13k",
+    startingPrice: "15k",
     logo: "./assets/images/logos/oldroll.png",
     notes: [
       "akun seller",
       "need email buyer"
     ],
     variants: [
-      { type: "Android", items: [
-        { duration: "Lifetime", price: "13k" }
+      { type: "Andro", items: [
+        { duration: "Lifetime", price: "15k" }
       ]}
     ]
   },
@@ -1193,15 +1478,280 @@ const PRICELIST = [
     id: "polar",
     name: "Polarr",
     category: "editing",
-    startingPrice: "11k",
+    startingPrice: "10k",
     logo: "./assets/images/logos/polar.png",
     notes: [
       "akun seller",
       "need email buyer"
     ],
     variants: [
-      { type: "iOS / Android", items: [
-        { duration: "1 tahun", price: "11k" }
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "10k" },
+        { duration: "1 Tahun", price: "16k" }
+      ]}
+    ]
+  },
+  {
+    id: "beautyplus",
+    name: "BeautyPlus",
+    category: "editing",
+    startingPrice: "20k",
+    logo: "./assets/images/logos/beautyplus.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "20k" }
+      ]}
+    ]
+  },
+  {
+    id: "epic",
+    name: "EPIC",
+    category: "editing",
+    startingPrice: "20k",
+    logo: "./assets/images/logos/epic.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "20k" }
+      ]}
+    ]
+  },
+  {
+    id: "faceapp",
+    name: "FaceApp",
+    category: "editing",
+    startingPrice: "19k",
+    logo: "./assets/images/logos/faceapp.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "19k" }
+      ]}
+    ]
+  },
+  {
+    id: "fomz",
+    name: "Fomz",
+    category: "editing",
+    startingPrice: "18k",
+    logo: "./assets/images/logos/fomz.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "18k" }
+      ]}
+    ]
+  },
+  {
+    id: "ifake",
+    name: "iFake",
+    category: "editing",
+    startingPrice: "19k",
+    logo: "./assets/images/logos/ifake.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "19k" }
+      ]}
+    ]
+  },
+  {
+    id: "inshot",
+    name: "InShot",
+    category: "editing",
+    startingPrice: "21k",
+    logo: "./assets/images/logos/inshot.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "21k" }
+      ]}
+    ]
+  },
+  {
+    id: "koloro",
+    name: "Koloro",
+    category: "editing",
+    startingPrice: "18k",
+    logo: "./assets/images/logos/koloro.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "18k" }
+      ]}
+    ]
+  },
+  {
+    id: "loficam",
+    name: "LofiCam",
+    category: "editing",
+    startingPrice: "18k",
+    logo: "./assets/images/logos/loficam.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "18k" }
+      ]}
+    ]
+  },
+  {
+    id: "lightroom",
+    name: "Lightroom",
+    category: "editing",
+    startingPrice: "16k",
+    logo: "./assets/images/logos/lightroom.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "16k" },
+        { duration: "1 Tahun", price: "21k" }
+      ]}
+    ]
+  },
+  {
+    id: "photoroom",
+    name: "Photoroom",
+    category: "editing",
+    startingPrice: "19k",
+    logo: "./assets/images/logos/photoroom.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "19k" }
+      ]}
+    ]
+  },
+  {
+    id: "picma",
+    name: "PicMa",
+    category: "editing",
+    startingPrice: "20k",
+    logo: "./assets/images/logos/picma.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "20k" }
+      ]}
+    ]
+  },
+  {
+    id: "proccd",
+    name: "ProCCD",
+    category: "editing",
+    startingPrice: "17k",
+    logo: "./assets/images/logos/proccd.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "6 Bulan", price: "17k" }
+      ]}
+    ]
+  },
+  {
+    id: "procreate",
+    name: "Procreate Pocket",
+    category: "editing",
+    startingPrice: "19k",
+    logo: "./assets/images/logos/procreate.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Pocket", items: [
+        { duration: "6 Bulan", price: "19k" }
+      ]}
+    ]
+  },
+  {
+    id: "remini",
+    name: "Remini",
+    category: "editing",
+    startingPrice: "7k",
+    logo: "./assets/images/logos/remini.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Andro APK", items: [
+        { duration: "7 Hari", price: "8k" },
+        { duration: "1 Tahun", price: "30k" }
+      ]},
+      { type: "Web Sharing", items: [
+        { duration: "7 Hari", price: "7k" },
+        { duration: "1 Bulan", price: "14k" }
+      ]},
+      { type: "Web Private", items: [
+        { duration: "1 Bulan", price: "20k" }
+      ]}
+    ]
+  },
+  {
+    id: "scrl",
+    name: "SCRL",
+    category: "editing",
+    startingPrice: "18k",
+    logo: "./assets/images/logos/scrl.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "18k" }
+      ]}
+    ]
+  },
+  {
+    id: "tezza",
+    name: "Tezza",
+    category: "editing",
+    startingPrice: "17k",
+    logo: "./assets/images/logos/tezza.png",
+    notes: [
+      "akun seller"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "1 Bulan", price: "17k" }
+      ]}
+    ]
+  },
+  {
+    id: "winkit",
+    name: "Winkit",
+    category: "editing",
+    startingPrice: "5k",
+    logo: "./assets/images/logos/winkit.png",
+    notes: [
+      "acc buyer"
+    ],
+    variants: [
+      { type: "Premium", items: [
+        { duration: "4 Hari", price: "5k" }
       ]}
     ]
   },
@@ -1228,14 +1778,30 @@ const PRICELIST = [
     id: "vpn-custom",
     name: "VPN Premium",
     category: "others",
-    startingPrice: "Chat Admin",
+    startingPrice: "15k",
     logo: "./assets/images/logos/vpn-custom.svg",
     notes: [
-      "tanya pl ke admin"
+      "tanya stok ke admin sebelum order"
     ],
     variants: [
-      { type: "Request Admin", items: [
-        { duration: "Custom Durasi", price: "Tanya Admin" }
+      { type: "Sharing Express", items: [
+        { duration: "1 Bulan", price: "15k" }
+      ]},
+      { type: "Sharing Nord", items: [
+        { duration: "1 Bulan", price: "30k" },
+        { duration: "1 Tahun", price: "36k" }
+      ]},
+      { type: "Sharing HMA", items: [
+        { duration: "1 Bulan", price: "16k" }
+      ]},
+      { type: "Sharing Surfshark", items: [
+        { duration: "2 Bulan", price: "18k" }
+      ]},
+      { type: "Sharing Windscribe", items: [
+        { duration: "1 Bulan", price: "21k" }
+      ]},
+      { type: "Priv HMA", items: [
+        { duration: "1 Bulan", price: "26k" }
       ]}
     ]
   },
